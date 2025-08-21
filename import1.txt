@@ -1,1 +1,2 @@
 This is the texxt 2
+New text is added
